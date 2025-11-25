@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="uniquindio.edu.co.gimnasiouq.controller.AsignarMembresiaController"
+            style="-fx-background-color: #111;">
+
+    <children>
+        <VBox alignment="CENTER" spacing="20"
+              AnchorPane.topAnchor="30" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+
+            <VBox spacing="15" prefWidth="420"
+                  style="-fx-background-color: #1b1b1b; -fx-padding: 25; -fx-background-radius: 12;">
+
+                <Label text="Asignar Membresía"
+                       style="-fx-text-fill: white; -fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+                <!-- Tipo membresía -->
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Label text="Tipo de Membresía:"
+                           style="-fx-text-fill: white; -fx-font-size: 14px;"/>
+                    <ComboBox fx:id="comboTipo" prefWidth="230"
+                              style="-fx-background-color: #2a2a2a; -fx-text-fill: white;"/>
+                </HBox>
+
+                <!-- Usuario -->
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Label text="Usuario:"
+                           style="-fx-text-fill: white; -fx-font-size: 14px;"/>
+                    <ComboBox fx:id="comboUsuarios" prefWidth="230"
+                              style="-fx-background-color: #2a2a2a; -fx-text-fill: white;"/>
+                </HBox>
+
+                <!-- Fecha inicio -->
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Label text="Fecha Inicio:"
+                           style="-fx-text-fill: white; -fx-font-size: 14px;"/>
+                    <DatePicker fx:id="fechaInicioPicker"/>
+                </HBox>
+
+                <!-- Fecha vencimiento -->
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Label text="Fecha Vencimiento:"
+                           style="-fx-text-fill: white; -fx-font-size: 14px;"/>
+                    <DatePicker fx:id="fechaFinPicker"/>
+                </HBox>
+
+                <!-- Costo -->
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Label text="Costo:"
+                           style="-fx-text-fill: white; -fx-font-size: 14px;"/>
+                    <TextField fx:id="txtCosto" prefWidth="120"
+                               style="-fx-background-color: #2a2a2a; -fx-text-fill: white;"/>
+                </HBox>
+
+                <Button text="Asignar"
+                        onAction="#asignarMembresia"
+                        style="-fx-background-color: #00ff62; -fx-text-fill: black;
+                               -fx-font-weight: bold; -fx-background-radius: 5;
+                               -fx-padding: 10 25; -fx-font-size: 14px;"/>
+            </VBox>
+
+        </VBox>
+    </children>
+
+</AnchorPane>

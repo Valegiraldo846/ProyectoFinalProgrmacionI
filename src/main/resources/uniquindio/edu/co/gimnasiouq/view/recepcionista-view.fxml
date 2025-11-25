@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="548.0" prefWidth="954.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uniquindio.edu.co.gimnasiouq.controller.RecepcionistaController">
+    <children>
+        <TabPane prefHeight="610.0" prefWidth="955.0">
+
+                  <!-- Registro de usuarios -->
+            <Tab style="-fx-background-color: black; -fx-border-color: #2BFF00; -fx-text-base-color: #2BFF00;" text="Registro de Usuarios">
+                <AnchorPane prefHeight="579.0" prefWidth="1015.0" style="-fx-background-color: black;">
+               <ImageView fitHeight="99.0" fitWidth="155.0" layoutX="620.0" layoutY="33.0" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@../images/descarga.png" />
+                  </image>
+               </ImageView>
+               <Label layoutX="230.0" layoutY="104.0" prefHeight="39.0" prefWidth="339.0" text="REGISTRO DE USUARIO" textFill="#2bff00">
+                  <font>
+                     <Font name="System Bold Italic" size="27.0" />
+                  </font>
+               </Label>
+               <TextField fx:id="txtNombre" layoutX="230.0" layoutY="172.0" prefHeight="26.0" prefWidth="301.0" promptText="nombre" style="-fx-background-color: null; -fx-border-color: #2BFF00; -fx-border-radius: 30; -fx-text-fill: #2BFF00;" />
+               <TextField fx:id="txtIdentificacion" layoutX="230.0" layoutY="216.0" prefHeight="26.0" prefWidth="301.0" promptText="identificación" style="-fx-background-color: null; -fx-border-color: #2BFF00; -fx-border-radius: 30; -fx-text-fill: #2BFF00;" />
+               <TextField fx:id="txtTelefono" layoutX="230.0" layoutY="259.0" prefHeight="26.0" prefWidth="301.0" promptText="teléfono" style="-fx-background-color: null; -fx-border-color: #2BFF00; -fx-border-radius: 30; -fx-text-fill: #2BFF00;" />
+               <TextField fx:id="txtEdad" layoutX="230.0" layoutY="304.0" prefHeight="26.0" prefWidth="301.0" promptText="edad" style="-fx-background-color: null; -fx-border-color: #2BFF00; -fx-border-radius: 30; -fx-text-fill: #2BFF00;" />
+               <Button layoutX="297.0" layoutY="408.0" mnemonicParsing="false" onAction="#registrarUsuario" prefHeight="26.0" prefWidth="166.0" style="-fx-background-color: #2BFF00; -fx-border-radius: 30; -fx-border-color: #2BFF00;" text="Registrar">
+                  <font>
+                     <Font name="System Bold" size="12.0" />
+                  </font>
+               </Button>
+               <ComboBox fx:id="cmbTipoUsuario" layoutX="231.0" layoutY="350.0" prefHeight="26.0" prefWidth="298.0" promptText="tipo de usuario" style="-fx-background-color: null; -fx-border-color: #2BFF00; -fx-border-radius: 30;" />
+               <VBox layoutX="856.0" layoutY="-15.0" prefHeight="66.0" prefWidth="100.0" />
+                </AnchorPane>
+            </Tab>
+
+                  <!-- Gestión de usuarios -->
+            <Tab text="Usuarios">
+                <AnchorPane prefHeight="556.0" prefWidth="849.0" style="-fx-background-color: black;">
+                    <VBox prefHeight="272.0" prefWidth="955.0" spacing="10">
+                        <padding>
+                            <Insets bottom="20" left="20" right="20" top="20" />
+                        </padding>
+
+                              <Label text="USUARIOS" textFill="#2bff00">
+                     <font>
+                        <Font name="System Bold Italic" size="14.0" />
+                     </font>
+                  </Label>
+
+                              <!-- Tabla de usuarios -->
+                        <TableView fx:id="tablaUsuarios" prefHeight="227.0" prefWidth="967.0">
+                            <columns>
+                                <TableColumn fx:id="colNombre" prefWidth="141.0" style="-fx-backgorund-color: black;" text="Nombre" />
+                                <TableColumn fx:id="colIdentificacion" prefWidth="133.0" text="Identificación" />
+                                <TableColumn fx:id="colTelefono" prefWidth="188.0" text="Teléfono" />
+                                <TableColumn fx:id="colEdad" prefWidth="81.0" text="Edad" />
+                                <TableColumn fx:id="colTipo" prefWidth="119.0" text="Tipo de Usuario" />
+                                <TableColumn fx:id="colMembresia" prefWidth="149.0" text="Membresía" />
+                                <TableColumn fx:id="colEstado" prefWidth="103.0" text="Estado" />
+                            </columns>
+                        </TableView>
+
+                          </VBox>
+               <AnchorPane layoutX="110.0" layoutY="261.0" prefHeight="283.0" prefWidth="370.0" style="-fx-border-color: green;">
+                  <children>
+                     <TextField fx:id="userTxtName" layoutX="111.0" layoutY="58.0" promptText="nombre" />
+                     <ImageView fitHeight="68.0" fitWidth="82.0" layoutX="14.0" layoutY="8.0" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                           <Image url="@../images/465409.png" />
+                        </image>
+                     </ImageView>
+                     <TextField fx:id="userTxtIdentificacion" layoutX="110.0" layoutY="103.0" promptText="Identificación" />
+                     <TextField fx:id="userTxtTelefono" layoutX="110.0" layoutY="151.0" promptText="teléfono" />
+                     <TextField fx:id="userTxtEdad" layoutX="110.0" layoutY="199.0" promptText="edad" />
+                  </children>
+               </AnchorPane>
+               <Button layoutX="540.0" layoutY="326.0" mnemonicParsing="false" onAction="#eliminarUsuario" prefHeight="26.0" prefWidth="142.0" text="Eliminar" />
+               <Button layoutX="542.0" layoutY="413.0" mnemonicParsing="false" onAction="#actualizarUsuario" prefHeight="26.0" prefWidth="138.0" text="Actualizar" />
+               <ImageView fitHeight="36.0" fitWidth="66.0" layoutX="697.0" layoutY="321.0" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@../images/11117312.png" />
+                  </image>
+               </ImageView>
+               <ImageView fitHeight="36.0" fitWidth="66.0" layoutX="697.0" layoutY="408.0" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@../images/2091540.png" />
+                  </image>
+               </ImageView>
+                </AnchorPane>
+            </Tab>
+
+                  <!-- Membresias -->
+            <Tab text="Membresías">
+                <AnchorPane style="-fx-background-color: #111;">
+                    <ScrollPane fitToWidth="true" layoutX="62.0" layoutY="50.0" style="-fx-background: #111;">
+                        <VBox alignment="CENTER" spacing="20" style="-fx-padding: 20;">
+
+                                  <!-- CONTENEDOR HORIZONTAL DE LAS 3 CARDS -->
+                            <HBox alignment="CENTER" spacing="20">
+
+                                      <!-- CARD BASICO -->
+                                <VBox prefWidth="250" spacing="10" style="-fx-background-color: #1b1b1b; -fx-padding: 15; -fx-background-radius: 10;">
+                                    <Label style="-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;" text="Básico" />
+                                    <Label prefHeight="17.0" prefWidth="50.0" style="-fx-text-fill: #00ff62;" text="\$20.000" />
+
+                                          <Label style="-fx-text-fill: white; -fx-font-weight: bold;" text="Beneficios incluidos:" />
+                                    <VBox spacing="5">
+                                        <Label style="-fx-text-fill: white;" text="• Acceso horario regular" />
+                                        <Label style="-fx-text-fill: white;" text="• 2 clases grupales/semana" />
+                                        <Label style="-fx-text-fill: white;" text="• Uso de vestidores" />
+                                        <Label style="-fx-text-fill: #00ff62; -fx-font-weight: bold;" text="Descuentos:" />
+                                        <Label style="-fx-text-fill: white;" text="Estudiantes: 10%" />
+                                        <Label style="-fx-text-fill: white;" text="Trabajadores: 5%" />
+                                    </VBox>
+
+                                          <Button fx:id="asignarBasico" onAction="#asignarBasico" style="-fx-background-color: #00ff62; -fx-text-fill: black; -fx-font-weight: bold; -fx-background-radius: 5;" text="Asignar" />
+                                </VBox>
+
+                                      <!-- CARD ESTANDAR -->
+                                <VBox prefWidth="250" spacing="10" style="-fx-background-color: #1b1b1b; -fx-padding: 15; -fx-background-radius: 10;">
+                                    <Label style="-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;" text="VIP" />
+                                    <Label prefHeight="17.0" prefWidth="52.0" style="-fx-text-fill: #00ff62;" text="\$25.000" />
+
+                                          <Label style="-fx-text-fill: white; -fx-font-weight: bold;" text="Beneficios incluidos:" />
+                                    <VBox spacing="5">
+                                        <Label style="-fx-text-fill: white;" text="• Acceso horario regular" />
+                                        <Label style="-fx-text-fill: white;" text="• 4 clases grupales/semana" />
+                                        <Label style="-fx-text-fill: white;" text="• Casillero personal" />
+                                        <Label style="-fx-text-fill: white;" text="• Asesoría inicial" />
+                                        <Label style="-fx-text-fill: #00ff62; -fx-font-weight: bold;" text="Descuentos:" />
+                                        <Label style="-fx-text-fill: white;" text="Estudiantes: 15%" />
+                                        <Label style="-fx-text-fill: white;" text="Trabajadores: 10%" />
+                                    </VBox>
+
+                                          <Button fx:id="asignarVIP" onAction="#asignarVIP" style="-fx-background-color: #00ff62; -fx-text-fill: black; -fx-font-weight: bold; -fx-background-radius: 5;" text="Asignar" />
+                                </VBox>
+
+                                      <!-- CARD PREMIUM -->
+                                <VBox prefWidth="250" spacing="10" style="-fx-background-color: #1b1b1b; -fx-padding: 15; -fx-background-radius: 10;">
+                                    <Label style="-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;" text="Premium" />
+                                    <Label prefHeight="17.0" prefWidth="54.0" style="-fx-text-fill: #00ff62;" text="\$35.000 " />
+
+                                          <Label style="-fx-text-fill: white; -fx-font-weight: bold;" text="Beneficios incluidos:" />
+                                    <VBox spacing="5">
+                                        <Label style="-fx-text-fill: white;" text="• Acceso ilimitado" />
+                                        <Label style="-fx-text-fill: white;" text="• Todas las clases grupales" />
+                                        <Label style="-fx-text-fill: white;" text="• Casillero personal" />
+                                        <Label style="-fx-text-fill: white;" text="• Asesoría nutricional mensual" />
+                                        <Label style="-fx-text-fill: white;" text="• Toalla incluida" />
+                                        <Label style="-fx-text-fill: white;" text="• Estacionamiento preferencial" />
+                                        <Label style="-fx-text-fill: #00ff62; -fx-font-weight: bold;" text="Descuentos:" />
+                                        <Label style="-fx-text-fill: white;" text="Estudiantes: 20%" />
+                                        <Label style="-fx-text-fill: white;" text="Trabajadores: 15%" />
+                                    </VBox>
+
+                                          <Button fx:id="asignarPremium" onAction="#asignarPremium" style="-fx-background-color: #00ff62; -fx-text-fill: black; -fx-font-weight: bold; -fx-background-radius: 5;" text="Asignar" />
+                                </VBox>
+
+                                  </HBox>
+                        </VBox>
+                    </ScrollPane>
+                </AnchorPane>
+            </Tab>
+
+      
+                  <!-- Clases -->
+            <Tab text="Clases">
+                <AnchorPane style="-fx-background-color: black;">
+                    <VBox spacing="20" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+
+                              <padding>
+                            <Insets bottom="20" left="30" right="30" top="20" />
+                        </padding>
+
+                              <!-- TÍTULO -->
+                        <Label alignment="CENTER" style="-fx-font-size: 22px; -fx-font-weight: bold;" text="GESTIÓN DE CLASES" textFill="#2bff00" />
+
+                              <!-- CUERPO PRINCIPAL: FORMULARIO + TABLA -->
+                        <HBox spacing="30">
+
+                                  <!-- FORMULARIO (Sin Entrenador) -->
+                            <VBox prefWidth="350" spacing="15" style="-fx-background-color: #111; -fx-background-radius: 10;                              -fx-padding: 20; -fx-effect: dropshadow(gaussian, #1f1f1f, 10, 0, 0, 3);">
+
+                                      <Label style="-fx-font-size: 16px; -fx-font-weight: bold;" text="Crear Clase" textFill="#2bff00" />
+
+                                      <VBox spacing="10">
+
+                                          <Label text="Nombre:" textFill="#2bff00" />
+                                    <TextField fx:id="txtClaseNombre" promptText="Nombre de la clase" style="-fx-background-color: #000; -fx-border-color: #2bff00;                                           -fx-text-fill: #2bff00; -fx-background-radius: 5;                                           -fx-border-radius: 5;" />
+
+                                          <Label text="Tipo:" textFill="#2bff00" />
+                                    <ComboBox fx:id="comboClaseTipo" promptText="Seleccione tipo" style="-fx-background-color: #000; -fx-border-color: #2bff00;                                          -fx-text-fill: #2bff00; -fx-background-radius: 5;                                          -fx-border-radius: 5;" />
+
+                                          <Label text="Horario:" textFill="#2bff00" />
+                                    <TextField fx:id="txtClaseHorario" promptText="Ej: Lunes 5pm" style="-fx-background-color: #000; -fx-border-color: #2bff00;                                           -fx-text-fill: #2bff00; -fx-background-radius: 5;                                           -fx-border-radius: 5;" />
+
+                                          <Label text="Cupo Máximo:" textFill="#2bff00" />
+                                    <TextField fx:id="txtClaseCupo" promptText="Ej: 20" style="-fx-background-color: #000; -fx-border-color: #2bff00;                                           -fx-text-fill: #2bff00; -fx-background-radius: 5;                                           -fx-border-radius: 5;" />
+                                </VBox>
+
+                                      <Button onAction="#crearClase" style="-fx-background-color: #2bff00; -fx-text-fill: black;                                    -fx-font-weight: bold; -fx-background-radius: 8;                                    -fx-cursor: hand; -fx-padding: 10 0;" text="Crear Clase" />
+
+                                  </VBox>
+
+                                  <!-- TABLA -->
+                            <VBox spacing="10" VBox.vgrow="ALWAYS">
+
+                                      <Label style="-fx-font-size: 16px; -fx-font-weight: bold;" text="Clases Registradas" textFill="#2bff00" />
+
+                                      <TableView fx:id="tablaClases" VBox.vgrow="ALWAYS">
+                                    <columns>
+                                        <TableColumn fx:id="colClaseNombre" prefWidth="123.0" text="Nombre" />
+                                        <TableColumn fx:id="colClaseTipo" prefWidth="99.0" text="Tipo" />
+                                        <TableColumn fx:id="colClaseHorario" prefWidth="107.0" text="Horario" />
+                                        <TableColumn fx:id="colClaseCupo" prefWidth="58.0" text="Cupo" />
+                                        <TableColumn fx:id="colClaseAcciones" prefWidth="152.0" text="Acciones" />
+                                    </columns>
+                                </TableView>
+
+                                  </VBox>
+
+                              </HBox>
+
+                          </VBox>
+                </AnchorPane>
+            </Tab>
+            <!-- Control de acceso -->
+            <Tab text="Control de Acceso">
+                <AnchorPane style="-fx-background-color: black; -fx-padding: 20;">
+                    <VBox spacing="20" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+
+                              <Label alignment="CENTER" style="-fx-text-fill: #2bff00; -fx-font-size: 22px; -fx-font-weight: bold;" text="Control de Acceso" />
+
+                              <!-- Campo Identificación + Botón Buscar -->
+                        <HBox alignment="CENTER_LEFT" maxWidth="400" spacing="10">
+                            <Label style="-fx-text-fill: #2bff00; -fx-font-weight: bold;" text="Identificación:" />
+                            <TextField fx:id="txtIdentificacionAcceso" prefWidth="250" promptText="Ingrese identificación" style="-fx-background-color: #111; -fx-border-color: #2bff00; -fx-text-fill: #2bff00; -fx-background-radius: 10; -fx-border-radius: 10;" />
+                            <Button  fx:id="btnCerrarSesion" onAction="#buscarUsuarioPorIdentificacion" style="-fx-background-color: #2bff00; -fx-text-fill: black; -fx-font-weight: bold; -fx-background-radius: 10;" text="Buscar" />
+                        </HBox>
+
+                              <!-- Datos del usuario en GridPane -->
+                        <GridPane hgap="15" maxWidth="500" vgap="12">
+                            <columnConstraints>
+                                <ColumnConstraints halignment="RIGHT" minWidth="140" />
+                                <ColumnConstraints hgrow="ALWAYS" minWidth="280" />
+                            </columnConstraints>
+                            <rowConstraints>
+                                <RowConstraints minHeight="35" />
+                                <RowConstraints minHeight="35" />
+                                <RowConstraints minHeight="35" />
+                                <RowConstraints minHeight="35" />
+                                <RowConstraints minHeight="35" />
+                                <RowConstraints minHeight="35" />
+                            </rowConstraints>
+
+                                  <Label style="-fx-text-fill: #2bff00;" text="Nombre:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                            <TextField fx:id="txtNombreAcceso" editable="false" style="-fx-background-color: #111; -fx-border-color: #2bff00; -fx-text-fill: #2bff00;" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                                  <Label style="-fx-text-fill: #2bff00;" text="Teléfono:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                            <TextField fx:id="txtTelefonoAcceso" editable="false" style="-fx-background-color: #111; -fx-border-color: #2bff00; -fx-text-fill: #2bff00;" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                                  <Label style="-fx-text-fill: #2bff00;" text="Edad:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                            <TextField fx:id="txtEdadAcceso" editable="false" style="-fx-background-color: #111; -fx-border-color: #2bff00; -fx-text-fill: #2bff00;" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                                  <Label style="-fx-text-fill: #2bff00;" text="Tipo de Usuario:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                            <TextField fx:id="txtTipoUsuarioAcceso" editable="false" style="-fx-background-color: #111; -fx-border-color: #2bff00; -fx-text-fill: #2bff00;" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                                  <Label style="-fx-text-fill: #2bff00;" text="Membresía:" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+                            <TextField fx:id="txtMembresiaAcceso" editable="false" style="-fx-background-color: #111; -fx-border-color: #2bff00; -fx-text-fill: #2bff00;" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+                                  <Label style="-fx-text-fill: #2bff00;" text="Estado Membresía:" GridPane.columnIndex="0" GridPane.rowIndex="5" />
+                            <TextField fx:id="txtEstadoAcceso" editable="false" style="-fx-background-color: #111; -fx-border-color: #2bff00; -fx-text-fill: #2bff00;" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+
+                              </GridPane>
+
+                          </VBox>
+                </AnchorPane>
+            </Tab>
+
+              </TabPane>
+      <VBox />
+        <Button layoutX="851.0" layoutY="8.0" onAction="#cerrarSesion" prefHeight="22.0" prefWidth="95.0" style="-fx-background-color: #2BFF00; -fx-text-fill: black; -fx-font-weight: bold; -fx-background-radius: 20;" text="Cerrar sesión" textFill="RED" />
+    </children>
+</AnchorPane>

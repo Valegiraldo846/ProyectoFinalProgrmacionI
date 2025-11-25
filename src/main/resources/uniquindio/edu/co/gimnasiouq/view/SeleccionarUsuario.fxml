@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="uniquindio.edu.co.gimnasiouq.controller.SeleccionarUsuarioController"
+      spacing="15"
+      style="-fx-background-color: black;"
+      alignment="TOP_CENTER"
+      prefWidth="450"
+      prefHeight="400">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Seleccione un usuario para registrar en la clase"
+           style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2bff00;" />
+
+    <TableView fx:id="tablaUsuarios" prefHeight="280" prefWidth="410"
+               style="-fx-border-color: #2bff00; -fx-border-radius: 10; -fx-background-color: #111; -fx-text-fill: #2bff00;">
+        <columns>
+            <TableColumn text="Nombre" fx:id="colNombre" prefWidth="150"
+                         style="-fx-alignment: CENTER_LEFT; -fx-text-fill: black;"/>
+            <TableColumn text="ID" fx:id="colIdentificacion" prefWidth="120"
+                         style="-fx-alignment: CENTER; -fx-text-fill: black;"/>
+            <TableColumn text="Tipo" fx:id="colTipo" prefWidth="140"
+                         style="-fx-alignment: CENTER; -fx-text-fill: black;"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="20" alignment="CENTER">
+        <Button text="Agregar a la clase" onAction="#agregarUsuarioAClase"
+                style="-fx-background-color: #2bff00; -fx-text-fill: black; -fx-font-weight: bold; -fx-padding: 8 20 8 20; -fx-background-radius: 30;"
+                prefWidth="150" />
+        <Button text="Cancelar" onAction="#cerrarVentana"
+                style="-fx-background-color: #c0392b; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 20 8 20; -fx-background-radius: 30;"
+                prefWidth="100" />
+    </HBox>
+
+</VBox>

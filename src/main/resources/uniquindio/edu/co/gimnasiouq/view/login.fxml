@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="545.0" prefWidth="431.0" style="-fx-background-color: #000000;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uniquindio.edu.co.gimnasiouq.controller.LoginController">
+   <children>
+      <Label layoutX="89.0" layoutY="188.0" text="Identificación" textFill="#fffdfd">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="96.0" layoutY="280.0" text="Contraseña" textFill="#fffdfd">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtIdentificacion" layoutX="89.0" layoutY="224.0" prefHeight="27.0" prefWidth="234.0" style="-fx-background-color: null; -fx-border-color: #2BFF00; -fx-border-radius: 15px; -fx-text-fill: #2BFF00;" />
+      <PasswordField fx:id="txtContrasena" layoutX="89.0" layoutY="314.0" prefHeight="27.0" prefWidth="234.0" style="-fx-background-color: null; -fx-border-color: #2BFF00; -fx-border-radius: 15px; -fx-text-fill: #2BFF00;" />
+      <ImageView fitHeight="153.0" fitWidth="195.0" layoutX="120.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/descarga.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="btnIngresar" layoutX="121.0" layoutY="395.0" mnemonicParsing="false" onAction="#handleLogin" prefHeight="26.0" prefWidth="169.0" style="-fx-background-color: #2BFF00; -fx-background-radius: 30;" text="Ingresar">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
